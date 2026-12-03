@@ -1,15 +1,218 @@
 // swift-interface-format-version: 1.0
-// swift-compiler-version: Apple Swift version 6.0.2 effective-5.10 (swiftlang-6.0.2.1.2 clang-1600.0.26.4)
-// swift-module-flags: -target x86_64-apple-ios13.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-bare-slash-regex -module-name DeviceFingerPrint
-import CoreLocation
+// swift-compiler-version: Apple Swift version 6.2.4 effective-5.10 (swiftlang-6.2.4.1.4 clang-1700.6.4.2)
+// swift-module-flags: -target x86_64-apple-ios13.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name DeviceFingerPrint
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2.4
+import AdSupport
 @_exported import DeviceFingerPrint
+import Foundation
+import MessageUI
+import MobileCoreServices
 import Swift
+import UIKit
 import _Concurrency
 import _StringProcessing
 import _SwiftConcurrencyShims
-@_hasMissingDesignatedInitializers public class Device {
+public struct Sysctl {
+  public enum Error : Swift.Error {
+    case unknown
+    case malformedUTF8
+    case invalidSize
+    case posixError(_DarwinFoundation1.POSIXErrorCode)
+  }
+  public static func data(for keys: [Swift.Int32]) throws -> [Swift.Int8]
+  public static func keys(for name: Swift.String) throws -> [Swift.Int32]
+  public static func value<T>(ofType: T.Type, forKeys keys: [Swift.Int32]) throws -> T
+  public static func value<T>(ofType type: T.Type, forKeys keys: Swift.Int32...) throws -> T
+  public static func value<T>(ofType type: T.Type, forName name: Swift.String) throws -> T
+  public static func string(forKeys: [Swift.Int32]) throws -> Swift.String
+  public static func string(forKeys: Swift.Int32...) throws -> Swift.String
+  public static func string(forName: Swift.String) throws -> Swift.String
+}
+extension DeviceFingerPrint.Device {
   public static func getInfoAsDictionary() -> [Swift.String : Any]
+  #if compiler(>=5.3) && $NonescapableTypes
   public static func getInfoAsJsonData() -> Foundation.Data?
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   public static func getInfoAsJsonString() -> Swift.String?
+  #endif
+}
+@_inheritsConvenienceInitializers @objc public class Device : ObjectiveC.NSObject, Swift.Codable {
+  open var fingerprint: DeviceFingerPrint.Fingerprint
+  @objc public func toJSON() throws -> Foundation.Data
+  @objc public func toJSONString() throws -> Swift.String
+  @objc public func toDictionary() throws -> [Swift.String : Any]
+  @objc override dynamic public init()
+  @objc deinit
+  public func encode(to encoder: any Swift.Encoder) throws
+  required public init(from decoder: any Swift.Decoder) throws
+}
+@objc open class DeviceId : ObjectiveC.NSObject, Swift.Codable {
+  open var name: Swift.String!
+  open var value: Swift.String!
+  public init(name: Swift.String, value: Swift.String)
+  #if compiler(>=5.3) && $NonescapableTypes
+  open func toJSONString() throws -> Swift.String?
+  #endif
+  open func toJSON() throws -> Foundation.Data
+  open class func fromJSONToDeviceId(data: Foundation.Data) throws -> DeviceFingerPrint.DeviceId
+  open class func fromJSON(data: Foundation.Data) throws -> [DeviceFingerPrint.DeviceId]
+  @objc deinit
+  open func encode(to encoder: any Swift.Encoder) throws
+  required public init(from decoder: any Swift.Decoder) throws
+}
+@objc @_inheritsConvenienceInitializers open class Fingerprint : ObjectiveC.NSObject, Swift.Codable {
+  open var os: Swift.String?
+  open var vendorIds: [DeviceFingerPrint.DeviceId]?
+  open var model: Swift.String?
+  open var systemVersion: Swift.String?
+  open var resolution: Swift.String?
+  open var vendorSpecificAttributes: DeviceFingerPrint.VendorSpecificAttributes?
+  open var diskSpace: Swift.UInt?
+  open var freeDiskSpace: Swift.UInt?
+  open var ram: Swift.UInt?
+  @objc override dynamic public init()
+  public enum FingerprintKeys : Swift.String, Swift.CodingKey {
+    case vendorSpecificAttributes
+    case vendorIds
+    case systemVersion
+    case diskSpace
+    case freeDiskSpace
+    case model
+    case resolution
+    case os
+    case ram
+    #if compiler(>=5.3) && $NonescapableTypes
+    public init?(rawValue: Swift.String)
+    #endif
+    #if compiler(>=5.3) && $NonescapableTypes
+    public init?(stringValue: Swift.String)
+    #endif
+    #if compiler(>=5.3) && $NonescapableTypes
+    public init?(intValue: Swift.Int)
+    #endif
+    public typealias RawValue = Swift.String
+    #if compiler(>=5.3) && $NonescapableTypes
+    public var intValue: Swift.Int? {
+      get
+    }
+    #endif
+    public var rawValue: Swift.String {
+      get
+    }
+    public var stringValue: Swift.String {
+      get
+    }
+  }
+  public func encode(to encoder: any Swift.Encoder) throws
+  #if compiler(>=5.3) && $NonescapableTypes
+  open func toJSONString() throws -> Swift.String?
+  #endif
+  open func toJSON() throws -> Foundation.Data
+  open class func fromJSON(data: Foundation.Data) throws -> DeviceFingerPrint.Fingerprint
+  open func deviceFingerprint()
+  @objc deinit
+  required public init(from decoder: any Swift.Decoder) throws
+}
+@_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers @objc open class MercadoPagoDevicesSDK : ObjectiveC.NSObject {
+  @objc public class var shared: DeviceFingerPrint.MercadoPagoDevicesSDK {
+    @objc get
+  }
+  public func getInfo() -> DeviceFingerPrint.Device
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func getInfoAsJsonData() -> Foundation.Data?
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func getInfoAsJsonString() -> Swift.String?
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func getInfoAsDictionary() -> [Swift.String : Any]?
+  #endif
   @objc deinit
 }
+@_hasMissingDesignatedInitializers open class Utils {
+  @objc deinit
+}
+@objc @_inheritsConvenienceInitializers open class VendorSpecificAttributes : ObjectiveC.NSObject, Swift.Codable {
+  open var deviceIdiom: Swift.String?
+  open var canSendSMS: Swift.Bool
+  open var canMakePhoneCalls: Swift.Bool
+  open var deviceLanguage: Swift.String?
+  open var deviceModel: Swift.String?
+  open var deviceName: Swift.String?
+  open var deviceFamily: Swift.Int
+  open var simulator: Swift.Bool
+  open var platform: Swift.String
+  open var featureCamera: Swift.Bool
+  open var featureFrontCamera: Swift.Bool
+  open var featureFlash: Swift.Bool
+  open var videoCameraAvailable: Swift.Bool
+  open var retinaDisplayCapable: Swift.Bool
+  open var cpuCount: Swift.UInt32?
+  public enum DeviceFamily : Swift.Int {
+    case DeviceFamilyiPhone, DeviceFamilyiPod, DeviceFamilyiPad, DeviceFamilyAppleTV, DeviceFamilyUnknown
+    #if compiler(>=5.3) && $NonescapableTypes
+    public init?(rawValue: Swift.Int)
+    #endif
+    public typealias RawValue = Swift.Int
+    public var rawValue: Swift.Int {
+      get
+    }
+  }
+  @objc override dynamic public init()
+  public enum vendorSpecificAttributesKeys : Swift.String, Swift.CodingKey {
+    case deviceIdiom
+    case canSendSMS
+    case canMakePhoneCalls
+    case deviceLanguage
+    case deviceModel
+    case deviceName
+    case featureCamera
+    case featureFrontCamera
+    case featureFlash
+    case videoCameraAvailable
+    case retinaDisplayCapable
+    case cpuCount
+    case deviceFamily
+    case simulator
+    case platform
+    #if compiler(>=5.3) && $NonescapableTypes
+    public init?(rawValue: Swift.String)
+    #endif
+    #if compiler(>=5.3) && $NonescapableTypes
+    public init?(stringValue: Swift.String)
+    #endif
+    #if compiler(>=5.3) && $NonescapableTypes
+    public init?(intValue: Swift.Int)
+    #endif
+    public typealias RawValue = Swift.String
+    #if compiler(>=5.3) && $NonescapableTypes
+    public var intValue: Swift.Int? {
+      get
+    }
+    #endif
+    public var rawValue: Swift.String {
+      get
+    }
+    public var stringValue: Swift.String {
+      get
+    }
+  }
+  public func encode(to encoder: any Swift.Encoder) throws
+  #if compiler(>=5.3) && $NonescapableTypes
+  open func toJSONString() throws -> Swift.String?
+  #endif
+  open func toJSON() throws -> Foundation.Data
+  open class func fromJSON(data: Foundation.Data) throws -> DeviceFingerPrint.VendorSpecificAttributes
+  @objc deinit
+  required public init(from decoder: any Swift.Decoder) throws
+}
+extension DeviceFingerPrint.Fingerprint.FingerprintKeys : Swift.Equatable {}
+extension DeviceFingerPrint.Fingerprint.FingerprintKeys : Swift.Hashable {}
+extension DeviceFingerPrint.Fingerprint.FingerprintKeys : Swift.RawRepresentable {}
+extension DeviceFingerPrint.VendorSpecificAttributes.DeviceFamily : Swift.Equatable {}
+extension DeviceFingerPrint.VendorSpecificAttributes.DeviceFamily : Swift.Hashable {}
+extension DeviceFingerPrint.VendorSpecificAttributes.DeviceFamily : Swift.RawRepresentable {}
+extension DeviceFingerPrint.VendorSpecificAttributes.vendorSpecificAttributesKeys : Swift.Equatable {}
+extension DeviceFingerPrint.VendorSpecificAttributes.vendorSpecificAttributesKeys : Swift.Hashable {}
+extension DeviceFingerPrint.VendorSpecificAttributes.vendorSpecificAttributesKeys : Swift.RawRepresentable {}
