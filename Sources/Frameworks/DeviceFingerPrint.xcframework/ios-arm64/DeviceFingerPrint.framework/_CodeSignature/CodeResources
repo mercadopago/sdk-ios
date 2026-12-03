@@ -4,88 +4,99 @@
 <dict>
 	<key>files</key>
 	<dict>
+		<key>Headers/BPXLUUIDHandler.h</key>
+		<data>
+		JqWP5MAtJsJ1PPzGmAbyT7DvTM4=
+		</data>
+		<key>Headers/DeviceFingerPrint-Swift.h</key>
+		<data>
+		WBJSmDxDqenmmTnbhnGPLM1dlOU=
+		</data>
 		<key>Headers/DeviceFingerPrint.h</key>
 		<data>
-		d7DJjMjByy+fuhkzhOrqZXXN6/E=
+		nImUhUSoiPXOs02gV5rvaep05LI=
 		</data>
 		<key>Info.plist</key>
 		<data>
-		3S5M/XITGtXdy02hFtoSg5KocoQ=
-		</data>
-		<key>Modules/DeviceFingerPrint.swiftmodule/arm64-apple-ios.abi.json</key>
-		<data>
-		CIeTrG9N+WQ+zQJD169sZ55VxZA=
+		dSiyBMR3uFNH7536SHnEmWgOJPM=
 		</data>
 		<key>Modules/DeviceFingerPrint.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		hnlHHNi0WOn3eb/tB+62LzPTH2s=
+		rzL/FQNdPlkGfkdSiSr7Kvmn8qk=
 		</data>
 		<key>Modules/DeviceFingerPrint.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		Q/TYlGpfSMCGzgWgud0x1tG1h5Y=
+		W+rdhTeEGwb/OBslWawz05Aq+ZI=
 		</data>
 		<key>Modules/DeviceFingerPrint.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		hnlHHNi0WOn3eb/tB+62LzPTH2s=
-		</data>
-		<key>Modules/DeviceFingerPrint.swiftmodule/arm64-apple-ios.swiftmodule</key>
-		<data>
-		w4WV7AfldmIYSFOaNOsyHwxFyAs=
+		rzL/FQNdPlkGfkdSiSr7Kvmn8qk=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
-		zOTVwwGGvhfRajrNLBYFdJfkjYs=
+		E7PbecgQKv621tOaaUeH65ouPBI=
+		</data>
+		<key>PrivacyInfo.xcprivacy</key>
+		<data>
+		Ez4UjkGjfBHaNEd1pZf/RDxfR9U=
 		</data>
 	</dict>
 	<key>files2</key>
 	<dict>
+		<key>Headers/BPXLUUIDHandler.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			x+Y4naFqwkuKLrI94wkI2oZvm6yvifatYw+Y/tqrTUA=
+			</data>
+		</dict>
+		<key>Headers/DeviceFingerPrint-Swift.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			vX8B5GHgd63tkS64JmBLtTQ5dSEYiCCAMhGJKzdvNgw=
+			</data>
+		</dict>
 		<key>Headers/DeviceFingerPrint.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			RDhxWE4qGo2T518YXNs7SjxkUwwmAXP0Y2Q0BqO4ADk=
-			</data>
-		</dict>
-		<key>Modules/DeviceFingerPrint.swiftmodule/arm64-apple-ios.abi.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			soa+sFlvRGzRMkcb9P8pQxh7XPgFqilpDzvYOQefqMg=
+			UWt6DwyY6Qt+Q8p8oViOgw3iHOLpJD6Eg7IeMzMU0p4=
 			</data>
 		</dict>
 		<key>Modules/DeviceFingerPrint.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			n9zw1xJFQnf41QomESELeHV/5bx/PhHLEDnB4IyI38M=
+			X2m2DP0tR08c7IZc/jQ+w5CaqZK8NTOzlZVq6KG/yyI=
 			</data>
 		</dict>
 		<key>Modules/DeviceFingerPrint.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			sIhO69+Ptznz6u1wQoTfP2NEYLnQUJal/vfIofcbdJY=
+			H4/tLWQQM01FcPEzag/4tbUw2f9PlqVe6DAIyfn4COI=
 			</data>
 		</dict>
 		<key>Modules/DeviceFingerPrint.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			n9zw1xJFQnf41QomESELeHV/5bx/PhHLEDnB4IyI38M=
-			</data>
-		</dict>
-		<key>Modules/DeviceFingerPrint.swiftmodule/arm64-apple-ios.swiftmodule</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			QWi73OLzj0HU5KojzJQdGM94JVp2iqb6UVihnyA+P1c=
+			X2m2DP0tR08c7IZc/jQ+w5CaqZK8NTOzlZVq6KG/yyI=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			XZ5ZnFzXXjPETKNFuwZ19tWSVubuuQoDqtVgOduL/as=
+			/I14ESdCFzTTQba16N0tpRJLRAWEY9i48hs1EAvwgU4=
+			</data>
+		</dict>
+		<key>PrivacyInfo.xcprivacy</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			KAmalFrtPzr4sktP3tGV0rVwbuZpmLRfQUr+xEOJz/A=
 			</data>
 		</dict>
 	</dict>

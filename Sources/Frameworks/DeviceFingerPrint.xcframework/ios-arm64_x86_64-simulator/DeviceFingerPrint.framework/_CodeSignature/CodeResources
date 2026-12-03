@@ -4,143 +4,132 @@
 <dict>
 	<key>files</key>
 	<dict>
+		<key>Headers/BPXLUUIDHandler.h</key>
+		<data>
+		JqWP5MAtJsJ1PPzGmAbyT7DvTM4=
+		</data>
+		<key>Headers/DeviceFingerPrint-Swift.h</key>
+		<data>
+		Of36hdRzoBwHhqMGiS2fSTixtVI=
+		</data>
 		<key>Headers/DeviceFingerPrint.h</key>
 		<data>
-		d7DJjMjByy+fuhkzhOrqZXXN6/E=
+		nImUhUSoiPXOs02gV5rvaep05LI=
 		</data>
 		<key>Info.plist</key>
 		<data>
-		oAaBbz8EzDAk59NXDkzkF9YuqJU=
-		</data>
-		<key>Modules/DeviceFingerPrint.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
-		<data>
-		CIeTrG9N+WQ+zQJD169sZ55VxZA=
+		7E2vDfpalv2EEsxXPojcWsBplJQ=
 		</data>
 		<key>Modules/DeviceFingerPrint.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		dlZEaf5j62nz1mJ7zN88cqKznBs=
+		VLHkw37AFRyPa7zjzYGV8j3I8wU=
 		</data>
 		<key>Modules/DeviceFingerPrint.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		LAlN5kjF3F8nIozA4+d4GO/wldo=
+		fW3vTyS9UDPYEJoJZP8Rgb7Rrjk=
 		</data>
 		<key>Modules/DeviceFingerPrint.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		dlZEaf5j62nz1mJ7zN88cqKznBs=
-		</data>
-		<key>Modules/DeviceFingerPrint.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
-		<data>
-		XszojWcx6vjmALe0nzGkgS82KC0=
-		</data>
-		<key>Modules/DeviceFingerPrint.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
-		<data>
-		CIeTrG9N+WQ+zQJD169sZ55VxZA=
+		VLHkw37AFRyPa7zjzYGV8j3I8wU=
 		</data>
 		<key>Modules/DeviceFingerPrint.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		1MUBMP3BBrWBC4RJCk12v50zAAY=
+		oQ5c5rkd23sF1x1COZ4e/6S/lo4=
 		</data>
 		<key>Modules/DeviceFingerPrint.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		sI7ufek4KVBdOeO8xY0JzbaC3OE=
+		8McZQwfCycsaP7mxZZD34azBiH0=
 		</data>
 		<key>Modules/DeviceFingerPrint.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		1MUBMP3BBrWBC4RJCk12v50zAAY=
-		</data>
-		<key>Modules/DeviceFingerPrint.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
-		<data>
-		7Ihp94Znr/wU5P7KpDSfcLon2J4=
+		oQ5c5rkd23sF1x1COZ4e/6S/lo4=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
-		zOTVwwGGvhfRajrNLBYFdJfkjYs=
+		E7PbecgQKv621tOaaUeH65ouPBI=
+		</data>
+		<key>PrivacyInfo.xcprivacy</key>
+		<data>
+		Ez4UjkGjfBHaNEd1pZf/RDxfR9U=
 		</data>
 	</dict>
 	<key>files2</key>
 	<dict>
+		<key>Headers/BPXLUUIDHandler.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			x+Y4naFqwkuKLrI94wkI2oZvm6yvifatYw+Y/tqrTUA=
+			</data>
+		</dict>
+		<key>Headers/DeviceFingerPrint-Swift.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			/IV5iZnjnnJsCCYKKZMtJtEdvnuLyaGyZEA3bP/Tf0o=
+			</data>
+		</dict>
 		<key>Headers/DeviceFingerPrint.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			RDhxWE4qGo2T518YXNs7SjxkUwwmAXP0Y2Q0BqO4ADk=
-			</data>
-		</dict>
-		<key>Modules/DeviceFingerPrint.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			soa+sFlvRGzRMkcb9P8pQxh7XPgFqilpDzvYOQefqMg=
+			UWt6DwyY6Qt+Q8p8oViOgw3iHOLpJD6Eg7IeMzMU0p4=
 			</data>
 		</dict>
 		<key>Modules/DeviceFingerPrint.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			CLDNYdMI1NPuM6sLxrTUx2v+kWcWoI/YWgAC4Qi7hZ8=
+			9e0C5utFOMWLelFf2HdhgXawU8U884in+wBF1Xvn4mg=
 			</data>
 		</dict>
 		<key>Modules/DeviceFingerPrint.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			qIViiX2ifhJ0NsTb0P6Kn2y9MWwlavWTb9oIiwHt07Q=
+			8Pk5mGxmpRwxyNOtE/HL4XfRJxoM16jJd2q6BxDx/yw=
 			</data>
 		</dict>
 		<key>Modules/DeviceFingerPrint.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			CLDNYdMI1NPuM6sLxrTUx2v+kWcWoI/YWgAC4Qi7hZ8=
-			</data>
-		</dict>
-		<key>Modules/DeviceFingerPrint.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			vLccBuvsjqyOuayo46RY4Rm1EmJHRXJu6LCvsBAMSSI=
-			</data>
-		</dict>
-		<key>Modules/DeviceFingerPrint.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			soa+sFlvRGzRMkcb9P8pQxh7XPgFqilpDzvYOQefqMg=
+			9e0C5utFOMWLelFf2HdhgXawU8U884in+wBF1Xvn4mg=
 			</data>
 		</dict>
 		<key>Modules/DeviceFingerPrint.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			UCJATny4DpBmZFrY3yg8BlfRuwTORmO3scd3TrPLRpE=
+			zlR/hlX+zvqW2Iw0tWIJs7ptzjjYVT+OA0qGV4sdKQQ=
 			</data>
 		</dict>
 		<key>Modules/DeviceFingerPrint.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			rIBx0gWuAa0CWUafWILMPeIVUOkCPQM81oy48esrct4=
+			AFC1Kxu83ygR8OVFC5Ny5dZ3WZ4CyIzKghRdpGpehpc=
 			</data>
 		</dict>
 		<key>Modules/DeviceFingerPrint.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			UCJATny4DpBmZFrY3yg8BlfRuwTORmO3scd3TrPLRpE=
-			</data>
-		</dict>
-		<key>Modules/DeviceFingerPrint.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			ab8VYL4JDkMdUTnLyVyLEky3rBIx5pm4V3OF/f8W2yU=
+			zlR/hlX+zvqW2Iw0tWIJs7ptzjjYVT+OA0qGV4sdKQQ=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			XZ5ZnFzXXjPETKNFuwZ19tWSVubuuQoDqtVgOduL/as=
+			/I14ESdCFzTTQba16N0tpRJLRAWEY9i48hs1EAvwgU4=
+			</data>
+		</dict>
+		<key>PrivacyInfo.xcprivacy</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			KAmalFrtPzr4sktP3tGV0rVwbuZpmLRfQUr+xEOJz/A=
 			</data>
 		</dict>
 	</dict>
