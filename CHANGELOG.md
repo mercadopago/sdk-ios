@@ -1,23 +1,3 @@
-## [1.3.0] - 2026-12-01
-
-### Added
-- Optional CVV masking for the security code field in `CoreMethods` (#294).
-- Native SDK credential registry, mirror normalizer and credential consumers (#290, #291, #292).
-- Shared iOS mirror driver and signed mirror v2 publication (#296, #297).
-
-### Fixed
-- `syncFocus` is now isolated to `MainActor` (#293).
-- Analytics events are isolated and CVV payloads are aligned (#289).
-
-### Changed
-- Updated the SDK release metadata to `1.3.0`.
-
-## [1.2.0] - 2026-10-28
-
-- fixed missing changes on playground (#276)
-- [CHOBK-5329](Feature-Branch): Payment Brick (#251)
-- docs(SMFINTECH-32897): add status-screen error and pending specs (#275)
-
 ## [1.0.1] - 2026-10-06
 
 ### Added
