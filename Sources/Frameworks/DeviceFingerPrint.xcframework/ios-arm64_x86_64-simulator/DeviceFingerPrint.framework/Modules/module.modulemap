@@ -4,3 +4,8 @@ framework module DeviceFingerPrint {
 
   module * { export * }
 }
+
+module DeviceFingerPrint.Swift {
+  header "DeviceFingerPrint-Swift.h"
+  requires objc
+}
