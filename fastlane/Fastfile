@@ -31,7 +31,7 @@ platform :ios do
     scan(
       scheme: "MercadoPagoSDK-Package",
       package_path: ".",
-      destination: "platform=iOS Simulator,name=iPhone 17",
+      destination: "platform=iOS Simulator,name=iPhone 13,OS=26.1",
       only_testing: ["SnapshotTests"],
       result_bundle: true,
       output_directory: "fastlane/snapshot_test_output",
@@ -41,12 +41,12 @@ platform :ios do
 
   desc "Record Snapshot Tests"
   lane :record_snapshots do
+    ENV["TEST_RUNNER_SNAPSHOT_TESTING_RECORD"] = "all"
     scan(
       scheme: "MercadoPagoSDK-Package",
       package_path: ".",
-      destination: "platform=iOS Simulator,name=iPhone 17",
+      destination: "platform=iOS Simulator,name=iPhone 13,OS=26.1",
       only_testing: ["SnapshotTests"],
-      xcargs: "SNAPSHOT_RECORD_MODE=YES",
       result_bundle: true,
       output_directory: "fastlane/snapshot_test_output",
       buildlog_path: "fastlane/snapshot_test_output"
