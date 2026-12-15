@@ -100,3 +100,6 @@ CLAUDE.local.md
 
 # SDD Kit — artefatos intermediarios de extracao (nao versionar)
 meli/extracted/
+
+# MercadoPagoCore.xcframework: temporarily local until the core binary is published.
+Sources/Frameworks/MercadoPagoCore.xcframework/

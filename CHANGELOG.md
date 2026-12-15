@@ -1,3 +1,11 @@
+## [Unreleased]
+
+### Added
+- Shared KMP core (`MercadoPagoCore`) as a binary target of the package, provided through
+  `CoreDependencyContainer`. No flow uses it yet and the public API does not change (#309).
+- `MercadoPagoCoreProvider` builds the core from the public key, reuses it while the key does not
+  change and builds a new one when it does, without closing the previous instance (#309).
+
 ## [1.3.0] - 2026-12-01
 
 ### Added

@@ -37,7 +37,7 @@ let package = Package(
         // Targets can depend on other targets in this package and products from dependencies.
         .target(
             name: "MPCore",
-            dependencies: ["MPAnalytics", "DeviceFingerPrint"]
+            dependencies: ["MPAnalytics", "DeviceFingerPrint", "MercadoPagoCore"]
         ),
         .target(
             name: "CoreMethods",
@@ -46,13 +46,17 @@ let package = Package(
         .target(
             name: "MPAnalytics"
         ),
-        
+
         .binaryTarget(
             name: "DeviceFingerPrint",
             path: "Sources/Frameworks/DeviceFingerPrint.xcframework"
         ),
 
-        
+        .binaryTarget(
+            name: "MercadoPagoCore",
+            path: "Sources/Frameworks/MercadoPagoCore.xcframework"
+        ),
+
         .target(
             name: "MercadoPagoCheckout",
             dependencies: ["MPComponents", "CoreMethods", "MPCore", "MPAnalytics"]
@@ -68,7 +72,7 @@ let package = Package(
               .process("Resources")
             ]
         ),
-        
+
         .target(
             name: "MPApplePay",
             dependencies: ["MPCore", "DeviceFingerPrint"]
